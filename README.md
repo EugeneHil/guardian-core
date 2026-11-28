@@ -1,4 +1,18 @@
-# guardian-core
+<p align="center">
+  <img src="docs/images/icon.png" width="120" alt="Guardian icon"/>
+</p>
+
+<h1 align="center">guardian-core</h1>
+
+<p align="center">Cross-platform C++17 rule engine of <strong>Guardian</strong> — a lightweight Endpoint DLP</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white" alt="C++17"/>
+  <img src="https://img.shields.io/badge/allocation-free%20paths-guaranteed-blue" alt="allocation-free guarantees"/>
+  <img src="https://img.shields.io/badge/coverage-%E2%89%A580%25-brightgreen" alt="coverage gate"/>
+</p>
+
+---
 
 Cross‑platform C++17 rule engine of **Guardian**, a lightweight Endpoint DLP, shared by the macOS agent and the Windows server. Also hosts the shared repository tooling (`tooling/`); shared design tokens (`design-tokens/`) are available.
 
